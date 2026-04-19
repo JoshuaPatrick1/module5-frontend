@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Module 5 Frontend</title>
+
+  <!-- Bootstrap CSS -->
+  <link 
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" 
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#">Module 5 Frontend</a>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <header class="bg-primary text-white text-center py-5">
+    <h1>Welcome to My Bootstrap Frontend</h1>
+    <p class="lead">This site is part of the Module 5 tutorial assignment.</p>
+  </header>
+
+  <!-- Content -->
+  <div class="container my-5">
+
+    <h2>About This Project</h2>
+    <p>
+      This is the frontend portion of the Module 5 assignment. It is built using HTML, CSS, and Bootstrap.
+    </p>
+
+    <hr>
+
+    <h3>Example Image</h3>
+    <img src="https://picsum.photos/800/300" class="img-fluid rounded mb-4" alt="Example">
+
+    <h3>Example List</h3>
+    <ul>
+      <li>Bootstrap layout</li>
+      <li>Responsive design</li>
+      <li>Navigation bar</li>
+      <li>Form with validation</li>
+    </ul>
+
+    <h3>Example Table</h3>
+    <table class="table table-striped">
+      <thead>
+        <tr>
+          <th>Feature</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Bootstrap</td>
+          <td>Included</td>
+        </tr>
+        <tr>
+          <td>Responsive Layout</td>
+          <td>Working</td>
+        </tr>
+        <tr>
+          <td>Form</td>
+          <td>Below</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>Contact Form</h3>
+    <form id="contactForm">
+      <div class="mb-3">
+        <label class="form-label">Name</label>
+        <input type="text" class="form-control" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Email</label>
+        <input type="email" class="form-control" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Message</label>
+        <textarea class="form-control" rows="4" required></textarea>
+      </div>
+
+      <button class="btn btn-primary" type="submit">Submit</button>
+    </form>
+
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script 
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js">
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>
